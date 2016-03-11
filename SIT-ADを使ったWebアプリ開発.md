@@ -47,7 +47,8 @@ SIT-ADのアーキタイプにはDB、APサーバー等の各種開発ツール�
 
 ### デバッグ
 
-Eclipseの起動構成「20_was-liberty-run」を「実行」ではなく「デバッグ」から実行します。(プロジェクト右クリック ＞ 「__デバッグ__」 ＞ 「__Mavenビルド__」)
+Eclipseの起動構成「20_was-liberty-run」を「実行」した後、「22_was-liberty-debugger」を「デバッグ実行」します。
+（ツールバーのデバッグボタン横の▼をクリック > 「デバッグ」から「22_was-liberty-debugger」を選択）
 従来のJavaアプリケーションと同様、Javaソースファイルにブレークポイントを設定しておけば、画面操作中にブレークポイント箇所でプログラム処理を一時停止できます。
 
 
@@ -91,7 +92,7 @@ DDLスクリプト内でデータファイルディレクトリを参照する�
 以下はDerbyのデータインポートユーティリティでの使用例です。
 
 ```
-CALL SYSCS_UTIL.SYSCS_IMPORT_DATA (null, 'USER_ENTITY', null, null, '${data}/user_entity.csv', ',', '"', 'UTF-8', 0);  
+CALL SYSCS_UTIL.SYSCS_IMPORT_DATA (null, 'USER_ENTITY', null, null, '${data}/user_entity.csv', ',', '"', 'UTF-8', 0);
 ```
 
 
