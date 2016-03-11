@@ -47,9 +47,9 @@ SIT-ADのアーキタイプにはDB、APサーバー等の各種開発ツール�
 
 ### デバッグ
 
-Eclipseの起動構成「20_was-liberty-run」を「実行」します。
-その後「22_was-liberty-debugger」を「デバッグ実行」します。
-（ツールバーのデバッグボタン横の▼をクリック > 「デバッグ」から「22_was-liberty-debugger」を選択）
+Eclipseの起動構成「20_was-liberty-run」を「実行」します。  
+その後「22_was-liberty-debugger」を「デバッグ実行」します。  
+（ツールバーのデバッグボタン横の▼をクリック > 「デバッグ」から「22_was-liberty-debugger」を選択）  
 従来のJavaアプリケーションと同様、Javaソースファイルにブレークポイントを設定しておけば、画面操作中にブレークポイント箇所でプログラム処理を一時停止できます。
 
 
