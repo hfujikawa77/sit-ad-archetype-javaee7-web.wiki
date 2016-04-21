@@ -20,11 +20,11 @@ javaee7-web-min
 https://console.ng.bluemix.net/  
 
 (2) 基本情報を転記  
-1) 転記元  
-1.1_bluemix-login-marked.jpg  
+1) 転記元
+[](1.1_bluemix-login-marked.jpg)
 <img src="https://github.com/hfujikawa77/sit-ad-archetype-javaee7-web/wiki/img/SIT-AD-Bluemixサポートの利用方法/1.1_bluemix-login-masked.jpg" width="500px"/>
 
-1.2_bluemix-dashboard-marked.jpg  
+[](1.2_bluemix-dashboard-marked.jpg)
 <img src="https://github.com/hfujikawa77/sit-ad-archetype-javaee7-web/wiki/img/SIT-AD-Bluemixサポートの利用方法/1.2_bluemix-dashboard-masked.jpg" width="500px"/>　　
 
 ※地域「米国南部」は https://api.ng.bluemix.net  
@@ -54,16 +54,16 @@ mvn package -P bluemix,skip-compile
 
 3.Bluemix上DBの資格情報を設定ファイルに記述  
 (1) Bluemix Web画面から2でプッシュしたアプリを開く  
-3.1_bluemix-open-app.jpg  
+[](3.1_bluemix-open-app.jpg)
 <img src="https://github.com/hfujikawa77/sit-ad-archetype-javaee7-web/wiki/img/SIT-AD-Bluemixサポートの利用方法/3.1_bluemix-open-app.jpg" width="500px"/>　
 
 (2) バインドされているSQLDBの資格情報を開く  
-3.2_bluemix-open-sqldb.jpg  
+[](3.2_bluemix-open-sqldb.jpg)
 <img src="https://github.com/hfujikawa77/sit-ad-archetype-javaee7-web/wiki/img/SIT-AD-Bluemixサポートの利用方法/3.2_bluemix-open-sqldb.jpg" width="500px"/>　
 
 (3) 資格情報を転記  
 1) 転記元  
-3.3_bluemix-sqldb-masked.jpg  
+[](3.3_bluemix-sqldb-masked.jpg)
 <img src="https://github.com/hfujikawa77/sit-ad-archetype-javaee7-web/wiki/img/SIT-AD-Bluemixサポートの利用方法/3.3_bluemix-sqldb-masked.jpg" width="500px"/>　
 
 2) 転記先 (sqldb-bluemix.properties)  
@@ -76,7 +76,7 @@ db2.db.username=(9)
 db2.db.password=(10)	
 ```
 
-4.DB移行  
+4.DB移行
 CLIから下記コマンドを実行
 ```cmd
 mvn -P db-migrate,db2,sqldb-bluemix
